@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meine deutschen Texte</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Patrick+Hand&family=Nunito:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="cover-page" id="cover">
+    <div class="cover-lines"></div>
+    <div class="cover-inner">
+      <div class="cover-label">Deutschkurs · B1</div>
+      <h1 class="cover-title">Meine<br/>Texte</h1>
+      <div class="cover-subtitle">Sprechthemen zum Lernen</div>
+      <div class="cover-deco">✦</div>
+      <div class="cards-grid">
+        <div class="thumb-card" data-page="1">
+          <div class="thumb-num">1</div>
+          <div class="thumb-img-wrap">
+            <img src="img/1_arbeitsumfeld.jpg" alt="Arbeitsumfeld" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="thumb-placeholder" style="display:none">🏢</div>
+          </div>
+          <div class="thumb-title">Gutes<br/>Arbeitsumfeld</div>
+        </div>
+        <div class="thumb-card" data-page="2">
+          <div class="thumb-num">2</div>
+          <div class="thumb-img-wrap">
+            <img src="img/2_berufswahl.jpg" alt="Berufswahl" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="thumb-placeholder" style="display:none">💻</div>
+          </div>
+          <div class="thumb-title">Berufswahl</div>
+        </div>
+        <div class="thumb-card" data-page="3">
+          <div class="thumb-num">3</div>
+          <div class="thumb-img-wrap">
+            <img src="img/3_vorbild.jpg" alt="Vorbild" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="thumb-placeholder" style="display:none">🦅</div>
+          </div>
+          <div class="thumb-title">Vorbild</div>
+        </div>
+        <div class="thumb-card" data-page="4">
+          <div class="thumb-num">4</div>
+          <div class="thumb-img-wrap">
+            <img src="img/4_arbeitssuche.jpg" alt="Arbeitssuche" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="thumb-placeholder" style="display:none">🔍</div>
+          </div>
+          <div class="thumb-title">Arbeitssuche</div>
+        </div>
+        <div class="thumb-card" data-page="5">
+          <div class="thumb-num">5</div>
+          <div class="thumb-img-wrap">
+            <img src="img/5_bewerbung.jpg" alt="Bewerbungsgespräch" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="thumb-placeholder" style="display:none">🤝</div>
+          </div>
+          <div class="thumb-title">Bewerbungs-<br/>gespräch</div>
+        </div>
+        <div class="thumb-card" data-page="6">
+          <div class="thumb-num">6</div>
+          <div class="thumb-img-wrap">
+            <img src="img/6_gamingpc.jpg" alt="Gaming-PC" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="thumb-placeholder" style="display:none">🎮</div>
+          </div>
+          <div class="thumb-title">Gaming-PC</div>
+        </div>
+        <div class="thumb-card" data-page="7">
+          <div class="thumb-num">7</div>
+          <div class="thumb-img-wrap">
+            <img src="img/7_selbststaendig.jpg" alt="Selbstständig" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="thumb-placeholder" style="display:none">🥋</div>
+          </div>
+          <div class="thumb-title">Selbst-<br/>ständig</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OVERLAY / PAGE READER -->
+  <div class="overlay" id="overlay">
+    <div class="notebook" id="notebook">
+      <div class="notebook-spine"></div>
+
+      <!-- Nav buttons -->
+      <button class="nav-btn nav-prev" id="prevBtn" aria-label="Zurück">&#8592;</button>
+      <button class="nav-btn nav-next" id="nextBtn" aria-label="Weiter">&#8594;</button>
+      <button class="close-btn" id="closeBtn" aria-label="Schließen">✕</button>
+
+      <!-- Hole punches -->
+      <div class="hole hole1"></div>
+      <div class="hole hole2"></div>
+      <div class="hole hole3"></div>
+
+      <div class="page-content" id="pageContent">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
